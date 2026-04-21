@@ -1,0 +1,50 @@
+<html>
+<title>Moron Ataxxlet</title>
+<body>
+OK, here is AtaxxMoron, you better be able to beat this!
+<P>
+<A href="FAtaxxlet.html">Look here</A> to see the AtaxxPaul fromp AtaxxMoron!
+<hr>
+<P>
+<center>
+
+<applet code="Ataxxlet.class" width=440 height=540>
+<param name=Dim value=11>
+<param name=ssize value=40>
+<param name=Player1pos value="0,0:10,10">
+<param name=Player2pos value="10,0:0,10">
+<param name=BlocksPos value="7,3:3,7:2,2:8,8">
+<param name=Player2 value=AtaxxMoron>
+
+<H1> You need a java capable browser, like netscape 2.0! </H1>
+</applet>
+
+</center>
+<P>
+<HR>
+Here is the code for AtaxxMoron... All it does is take the first legal move.
+<P>
+<pre>
+class AtaxxMoron implements AtaxxPlayer
+{
+    public Move makeMove(AtaxxBoard b, int id) {
+        Move m = new Move(id);
+        if(!b.advanceLegalMove(m))
+            System.out.println("Uh.. AtaxxMoron asked to make move, no poss."); 
+
+        return(m);
+    }
+}
+</pre>
+<P>
+
+<HR size="5%">
+<A href="http://k2.cwru.edu/~ptb"><img src="http://k2.cwru.edu/~ptb/paul-id-small.gif">Back to
+My home page...</A>
+<HR>
+<address><A href="mailto:ptb@po.cwru.edu">ptb@po.cwru.edu</A></address>
+<HR>
+
+</body>
+</html>
+

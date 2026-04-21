@@ -1,0 +1,58 @@
+<html>
+<title>Ataxxlet</title>
+<body>
+Here is my <A href="http://k2.cwru.edu/~ptb/java.html">Java</A>
+ ataxx game, now with smoother movement and move visual
+feedback!  Just drag and drop the players.  You are Player 1, red and playing pclient.
+<P>
+<A href="rules.html">The rules</A> should be obvious after a minute or two.
+<P>
+<A href="AAtaxxlet.html">Look here</A> to see the computer play itself. <BR>
+Can't win? Try playing <A href="MAtaxxlet.html">AtaxxMoron</A> or
+<A href="UAtaxxlet.html">AtaxxMutant</A>, a brain damaged AtaxxPaul. <BR>
+Or try <A href="HAtaxxlet.html">here</A> to play against your self. <BR>
+If you have a low res monitor play <A href="LAtaxxlet.html">Little Ataxx</A>
+<P>
+Interesting note... These different games are all using the same Applet, the
+various Players are simply specified in the HTML parameters and the
+classes are dynamically loaded.  If somebody wanted write their
+own player all that they would have to do is make sure that it implemented the
+simple <A href="AtaxxPlayer.java">AtaxxPlayer</A> interface (see 
+<A href=MAtaxxlet.html>AtaxxMoron</A> for a minimal player), no changing 
+code or recompiling is nessesary.
+<hr>
+<P>
+<center>
+
+<applet code="Ataxxlet.class" width=440 height=540>
+<param name=Dim value=11>
+<param name=ssize value=40>
+<param name=Player1pos value="0,0:10,10">
+<param name=Player2pos value="10,0:0,10">
+<param name=BlocksPos value="6,6:4,4:7,3:3,7:2,2:8,8">
+<param name=Player2 value=AtaxxPaul>
+
+<H1> You need a java capable browser, like netscape 2.0. </H1>
+</applet>
+
+</center>
+<P>
+<HR>
+<P>
+<A href="Ataxxlet.tar">The Source code (tar).</A>
+<P>
+<H2>
+<A href="http://www.gamelan.com/noframe/Gamelan.arts.game.board.html">The 
+board games listing at Gamelan</A>
+</H2>
+<P>
+<HR size="5%">
+<A href="http://k2.cwru.edu/~ptb"><img src="http://k2.cwru.edu/~ptb/paul-id-small.gif">Back to
+My home page...</A>
+<HR>
+<address><A href="mailto:ptb@po.cwru.edu">ptb@po.cwru.edu</A></address>
+<HR>
+
+</body>
+</html>
+

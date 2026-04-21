@@ -1,0 +1,17 @@
+Written by Paul Buchheit, ptb@po.cwru.edu
+
+Ataxxlet can be played at http://k2.cwru.edu/~ptb/ataxx
+
+Several html files are included, the standard (main?) one is 
+Ataxxlet.html, others are included to demonstrate the ability
+to load different players on different boards.
+
+Also included:
+AAtaxxlet.html - Computer playing against itself on a large board, to
+                 pause a non-interactive game just click on the board.
+FAtaxxlet.html - A moron computer player gets thrashed by a good player.
+HAtaxxlet.html - No computer players, you play both.
+LAtaxxlet.html - Like Ataxxlet.html only on a small board.
+MAtaxxlet.html - An interactive game against the moron computer player.
+UAtaxxlet.html - An interactive game against the mutant AtaxxPaul (easy).
+
